@@ -61,9 +61,7 @@ I'm a Cloud Infrastructure Engineer specializing in Azure solutions and Infrastr
 <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/></a>
 
 ## Connect with Me
-![Website](https://img.shields.io/badge/Website-allenshq.com-blue%3Flogo%3Dfirefoxbrowser)
-
-[![Website](https://img.shields.io/badge/Website-allenstech.io-blue?style=flat-square&logo=google-chrome)](https://allenshq.com)
+[![Website](https://img.shields.io/badge/Website-allenshq.com-blue?logo=firefoxbrowser)](https://allenshq.com)
 
 ---
 <p align="center">
