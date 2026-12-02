@@ -22,6 +22,7 @@ I'm a Cloud Infrastructure Engineer specializing in Azure solutions and Infrastr
 
 <a href="https://azure.microsoft.com/en-in/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/></a>
 <a href="https://aws.amazon.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/aws-light.svg" alt="aws" width="40" height="40"/></a>
+<a href="https://oracle.com/cloud" target="_blank"><img src="https://www.tech-stack-icons.com/icon-assets/oracle-dark.svg" alt="oci" width="40" height="40"/></a>
 
 **Infrastructure as Code & Automation**
 
